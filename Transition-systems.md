@@ -6,15 +6,15 @@ currently supported
 ===================
 Class hierarchy (normal linestyle is inheritance, dotted is usage as an object within the class)
 
-[[img src=hierarchy.png width="800px" alt=hierarchy]]
+![hierarchy](https://raw.github.com/wiki/tulip-control/tulip-control/img/hierarchy.png)
 
 Todo: briefly explain what is available and what not.
 
 Examples created by transys_test.
 
-[[img src=test_fts.png alt=FTS]]
-[[img src=test_ofts.png alt=openFTS]]
-[[img src=test_ba.png alt=BA]]
+![FTS](https://raw.github.com/wiki/tulip-control/tulip-control/img/test_fts.png)
+![openFTS](https://raw.github.com/wiki/tulip-control/tulip-control/img/test_ofts.png)
+![BA](https://raw.github.com/wiki/tulip-control/tulip-control/img/test_ba.png)
 
 minimal examples
 ================
@@ -62,9 +62,9 @@ and a BA
 
 product of (closed) TS x BA
 ===========================
-[[img src=small_ba.png alt=FTS]]
-[[img src=small_fts.png alt=FTS]]
-[[img src=prod.png alt=FTS]]
+![FTS](https://raw.github.com/wiki/tulip-control/tulip-control/img/small_ba.png)
+![FTS](https://raw.github.com/wiki/tulip-control/tulip-control/img/small_fts.png)
+![FTS](https://raw.github.com/wiki/tulip-control/tulip-control/img/prod.png)
 
 implemented: transitions uniquely identified by label combination
 ======================
