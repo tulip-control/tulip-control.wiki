@@ -13,6 +13,10 @@ The documents pointed to above correspond to the most recent release.
 
 This wiki provides a quick and flexible means for coordinating development efforts.  For example, while a feature request and crucial discussion would be made using an ["enhancement" issue](https://github.com/tulip-control/tulip-control/issues?labels=enhancement&page=1&sort=updated&state=open), a plan for achieving it would be sketched on this wiki.
 
+## Wiki table of contents
+
+* [Drafts of code conventions](Drafts-of-code-conventions)
+
 ## Historical links
 
 * [Overhaul planning pages](overhaul-planning) -- outlines and notes relevant for the first release of version 1.0.
