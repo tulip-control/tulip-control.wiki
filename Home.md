@@ -9,6 +9,8 @@ This wiki is intended for developers of TuLiP, **not general users**.  Users sho
 * [Developer's Guide](http://tulip-control.sourceforge.net/doc/dev_guide.html)
 * [API Documentation](http://tulip-control.sourceforge.net/api-doc/)
 
+The documents pointed to above correspond to the most recent release.
+
 This wiki provides a quick and flexible means for coordinating development efforts.  For example, while a feature request and crucial discussion would be made using an ["enhancement" issue](https://github.com/tulip-control/tulip-control/issues?labels=enhancement&page=1&sort=updated&state=open), a plan for achieving it would be sketched on this wiki.
 
 ## Historical links
