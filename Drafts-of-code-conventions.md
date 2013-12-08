@@ -9,3 +9,21 @@ For verbatim extraction of code into documentation, we use the following approac
     #@foobar_end@
 
 That is, the `@` symbol defines a block label in the comment by convention.
+
+***
+
+## Branching and forking
+
+1. If you can work directly in master branch without making the existing
+API too volatile, then do so.
+
+2. Small, quick turnaround changes, anything involving more than one
+person, or anything which may be a long-term branch (e.g., ones
+concerning backwards compatibility) should happen as a branch on the
+main repo.
+
+3. Large changes by a single person and external contributions should be
+made via fork-and-pull-requests.
+
+An important test about whether or not you should follow option 1 is
+whether your changes break existing code.
