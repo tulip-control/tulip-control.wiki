@@ -15,8 +15,8 @@ This wiki provides a quick and flexible means for coordinating development effor
 
 ## Wiki table of contents
 
-* [Drafts of code conventions](Drafts-of-code-conventions)
+* [Drafts of code conventions](wiki/Drafts-of-code-conventions)
 
 ## Historical links
 
-* [Overhaul planning pages](overhaul-planning) -- outlines and notes relevant for the first release of version 1.0.
+* [Overhaul planning pages](wiki/overhaul-planning) -- outlines and notes relevant for the first release of version 1.0.
