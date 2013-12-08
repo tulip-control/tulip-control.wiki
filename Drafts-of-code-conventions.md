@@ -1,4 +1,4 @@
-This page provides idioms, conventions, and other notes concerning code style.  When these are sufficiently popular or demonstrated effective, they should be moved to the [Developer's Guide](), i.e., `doc/dev_guide.rst` in the source tree.
+This page provides idioms, conventions, and other notes concerning code style.  When these are sufficiently popular or demonstrated effective, they should be moved to the Developer's Guide ([recent release](http://tulip-control.sourceforge.net/doc/dev_guide.html)), i.e., `doc/dev_guide.rst` in the source tree.
 
 ***
 
