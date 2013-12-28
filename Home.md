@@ -16,6 +16,7 @@ This wiki provides a quick and flexible means for coordinating development effor
 ## Wiki table of contents
 
 * [Drafts of code conventions](wiki/Drafts-of-code-conventions)
+* [polytope subpackage independence](wiki/polytope-subpackage-independence)
 
 ## Historical links
 
