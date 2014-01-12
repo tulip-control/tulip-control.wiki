@@ -8,7 +8,7 @@ In no particular order,
   * Previously this has been accomplished in an ad hoc fashion using [pickle](http://docs.python.org/2.7/library/pickle.html) or NumPy NPZ files (cf. [NumPy IO documentation](http://docs.scipy.org/doc/numpy/reference/routines.io.html)).
   * **Proposal (sketch):** Use a pickle or NPZ file as a container.  The contents are predictable and include at least a format version number.  While collections of `Polytope` objects can be in a single file, if there is one `Polytope`, then the file may be used to instantiate a new `Polytope` instance.
 
-2. Restructure the package to be more object oriented with memory efficiency in mind. It is suggested that the separate `Polytope` and `Region` classes be replaced by a single `Polytope` class. A `Polytope` object represents a (possibly non-convex) polytope comprised of convex polytopes. These are stored as a list of matrices, in hyperplane representation. Some possible magic methods are:
+2. Restructure the package to be more object oriented with memory efficiency in mind. It is suggested that the separate `Polytope` and `Region` classes be replaced by a single `Polytope` class. A `Polytope` object represents a (possibly non-convex) polytope comprised of convex polytopes. These are stored as a list of matrices, in halfspace representation. Some possible magic methods are:
 
 - `__contains__` for checking if a point is inside the polytope. It may be possible to make this function accept a matrix whose columns are the points, for vectorization purposes.
 - `__le__`, `__ge__`, `__lt__`, `__gt__` operations for comparing `Polytopes` with each other with respect to the subset relation.
