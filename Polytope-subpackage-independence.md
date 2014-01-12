@@ -12,10 +12,10 @@ In no particular order,
 
 - `__contains__` for checking if a point is inside the polytope. It may be possible to make this function accept a matrix whose columns are the points, for vectorization purposes.
 - `__le__`, `__ge__`, `__lt__`, `__gt__` operations for comparing `Polytopes` with each other with respect to the subset relation.
-- `__add__` for set union
+- `__add__` for Minkowski sum
 - `__sub__` for set difference
 - `__and__` for set intersection
-- `__mul__` for Minkowski product
+- `__or__` for set union
 - `__div__` for projection
 - `__len__` return the number of convex polytopes comprising this `Polytope`
 - `__copy__`
@@ -38,6 +38,7 @@ other methods:
 - `extreme`
 - `qhull`
 - `plot` for plotting in given axes (or `gca` in case no axes provided)
+- `text` to annotate with text the plot, placed at the given point, or at the Chebyshev center if none provided.
 
 and hidden attributes:
 
