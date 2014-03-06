@@ -14,19 +14,27 @@ That is, the `@` symbol defines a block label in the comment by convention.
 
 ## Branching and forking
 
-1. If you can work directly in master branch without making the existing
-API too volatile, then do so.
+temporarily saved to allow time for links to be updated.  The new section is [Committing guidelines](https://github.com/tulip-control/tulip-control/wiki/Drafts-of-code-conventions#Committing_guidelines).  Please update your references.
 
-2. Small, quick turnaround changes, anything involving more than one
-person, or anything which may be a long-term branch (e.g., ones
-concerning backwards compatibility) should happen as a branch on the
-main repo.
+## Committing guidelines
 
-3. Large changes by a single person and external contributions should be
-made via fork-and-pull-requests.
+**meta:**  From an email by Richard Murray on the tulip-control-discuss mailing list on 3 Mar 2014: "Not that any of this should stop people from exploring new directions in branches and trying things out.  The mechanism below will help make sure that merging back into master gets at least some level of review."
 
-An important test about whether or not you should follow option 1 is
-whether your changes break existing code.
+The usual conventions for the meaning of terms like "must", "should", and "may" are used below.  Cf. [RFC 2119](http://www.ietf.org/rfc/rfc2119.txt).
+
+On master branch,
+
+1. bugfixes, corrections or additions to documentation, and trivial whitespace changes may be made without restraint;
+
+2. substantial additions of new code must be reviewed by someone or be preceded by a ping to the mailing list to avoid redundant effort; additions must also be accompanied by unit tests or examples;
+
+3. substantial changes must be reviewed by someone, and should include tests or examples.
+
+In the above, changesets that are "reviewed by someone" must be on a different branch or fork before appearing on master.  An exception to all of the above is `contrib/`, which is not a part of tulip per se, and under which commits can be made without restraint.
+
+Concerning items 2 and 3 above, what constitutes sufficient code test coverage or demonstrating examples is difficult to declare generally, so should be decided as part of review.  Notice that documentation requirements are omitted in items 2 and 3.  This is because tests and examples may provide a sort of executable documentation.
+
+The guidelines above apply only to master branch.  Work may proceed without restraint in any branches or forks.  Creation of branches should include an email to the tulip-control-discuss mailing list indicating what the plan is for the branch.
 
 ***
 
