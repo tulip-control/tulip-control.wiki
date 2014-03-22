@@ -8,7 +8,16 @@ In no particular order,
   * Previously this has been accomplished in an ad hoc fashion using [pickle](http://docs.python.org/2.7/library/pickle.html) or NumPy NPZ files (cf. [NumPy IO documentation](http://docs.scipy.org/doc/numpy/reference/routines.io.html)).
   * **Proposal (sketch):** Use a pickle or NPZ file as a container.  The contents are predictable and include at least a format version number.  While collections of `Polytope` objects can be in a single file, if there is one `Polytope`, then the file may be used to instantiate a new `Polytope` instance.
 
-2. Restructure the package to be more object oriented with memory efficiency in mind. It is suggested that the separate `Polytope` and `Region` classes be replaced by a single `Polytope` class. A `Polytope` object represents a (possibly non-convex) polytope comprised of convex polytopes. These are stored as a list of matrices, in halfspace representation. Some possible magic methods are:
+2. Restructure the package to be more object oriented with memory efficiency in mind. It is suggested that the separate `Polytope` and `Region` classes be replaced by a single `Polytope` class. A `Polytope` object represents a (possibly non-convex) polytope comprised of convex polytopes.
+
+The current implementation operates at the basic level on convex polytopes using convex optimization.
+So it might be advantageous to:
+
+- rename `Polytope` to `ConvexPolytope` to be explicit and recommend that users use it only if they want to enforce convexity or have special interest in detailed handling of geometric operations.
+
+- rename `Region` to `Polytope` and expose that as the main object of computation. A `Region` currently is a non-convex polytope which is represented as the disjoint union of convex polytopes. In that respect a `Region` is a partition of a set into `ConvexPolytope` objects. As such it can also contain adjacency information, which could help optimize some operations. For this reason it could be subclassed from the `MetricPartition` class, however it will be specialized and optimized for polytope operations, so it is presumably better to keep it as a separate `Polytope` object. Other reasons for keeping it separate is that usually want polytopes to be connected and could provide `separate` as a method for that purpose. In any case, if it proves a better design choice in the future, we can subclass it from `MetricPartition`. So eventually a `SymbolicPartition` will be a partition of a Euclidean space subset into `Polytope` objects, which themselves are connected partitions comprised of `ConvexPolytope` objects.
+
+These are stored as a list of matrices, in halfspace representation. Some possible magic methods are:
 
 - `__contains__` for checking if a point is inside the polytope. It may be possible to make this function accept a matrix whose columns are the points, for vectorization purposes.
 - `__le__`, `__ge__`, `__lt__`, `__gt__` operations for comparing `Polytopes` with each other with respect to the subset relation.
