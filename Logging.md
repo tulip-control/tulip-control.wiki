@@ -1,1 +1,0 @@
-The purpose of this page is to organize goals and actual design of logging in TuLiP.  It follows an [email thread](https://sourceforge.net/p/tulip-control/mailman/message/31832938/) on the [tulip-control-discuss mailing list](https://sourceforge.net/p/tulip-control/mailman/tulip-control-discuss/), which is not public.
