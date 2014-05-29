@@ -8,6 +8,7 @@ This wiki is intended for developers of TuLiP, **not general users**.  Users sho
 * [User's Guide](http://tulip-control.sourceforge.net/doc/)
 * [Developer's Guide](http://tulip-control.sourceforge.net/doc/dev_guide.html)
 * [API Documentation](http://tulip-control.sourceforge.net/api-doc/)
+* [recent snapshot of API Documentation](http://tulip-control.sourceforge.net/api-doc-draft/) from master branch
 
 The documents pointed to above correspond to the most recent release.
 
