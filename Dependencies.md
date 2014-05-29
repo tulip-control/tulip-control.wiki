@@ -50,7 +50,7 @@ Here is a first cut on classifying dependencies for version 0.4a.
 * [cvxopt](http://abel.ee.ucla.edu/cvxopt/)
 * java (version 1.6 or newer)
 
-Packages labeled with "(EPD)" are available as part of the [http://enthought.com Enthought Python Distribution].  If you don't already have ipython and scipy installed, using the EPD distribution will save you a lot of time.  The (free) EPD-lite distribution together with cvxopt and pyparsing is sufficient to run TuLiP.
+Packages labeled with "(EPD)" are available as part of the [Enthought Python Distribution](https://enthought.com/products/epd).  If you don't already have ipython and scipy installed, using the EPD distribution will save you a lot of time.  The (free) EPD-lite distribution together with cvxopt and pyparsing is sufficient to run TuLiP.
 
 ### Recommended because of additional functionality related to control synthesis
 
