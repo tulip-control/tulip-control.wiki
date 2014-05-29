@@ -1,10 +1,10 @@
 # Welcome to the TuLiP Developers' Wiki!
 
-This wiki is intended for developers of TuLiP, **not general users**.  Users should begin at the [TuLiP summary page](http://www.cds.caltech.edu/tulip).
+This wiki is intended for developers of TuLiP, **not general users**.  Users should begin at the [TuLiP summary page](http://tulip-control.org).
 
 ## Documentation orientation
 
-* [Main entry point for newcomers](http://www.cds.caltech.edu/tulip) (also called the "summary page")
+* [Main entry point for newcomers](http://tulip-control.org) (also called the "summary page")
 * [User's Guide](http://tulip-control.sourceforge.net/doc/)
 * [Developer's Guide](http://tulip-control.sourceforge.net/doc/dev_guide.html)
 * [API Documentation](http://tulip-control.sourceforge.net/api-doc/)
