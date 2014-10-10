@@ -53,3 +53,9 @@ This section may eventually be moved to an independent page, given its general r
 - **wontfix**: a known bug for which there are no plans of correction.
 
 - **invalid**: mistaken issues, because I am not aware of a way to delete issues.
+
+## Draft coding style
+
+The purpose of this section is to collect new coding styles under consideration before they are added to the official [TuLiP Developer's Guide](http://tulip-control.sourceforge.net/doc/dev_guide.html).
+
+Whitespace used to preserve indentation on blank lines should be regarded as trailing whitespace, as expounded by Ioannis in [a message](https://sourceforge.net/p/tulip-control/mailman/message/32903471/) on the tulip-control-discuss mailing list.  (N.B., the archives of that mailing list are not available for anonymous reading.)
