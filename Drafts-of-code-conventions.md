@@ -54,6 +54,8 @@ This section may eventually be moved to an independent page, given its general r
 
 - **invalid**: mistaken issues, because I am not aware of a way to delete issues.
 
+- **candidate**: despite a corresponding solution not appearing yet on `master` branch, at least one person considers it implemented (on a different branch or fork) and the discussion stabilized, so it is candidate to be closed/merged. (Following and quoting from emails that led to this label on the tulip-control-discuss mailing list.)
+
 ## Draft coding style
 
 The purpose of this section is to collect new coding styles under consideration before they are added to the official [TuLiP Developer's Guide](http://tulip-control.sourceforge.net/doc/dev_guide.html).
