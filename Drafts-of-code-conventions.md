@@ -60,4 +60,8 @@ This section may eventually be moved to an independent page, given its general r
 
 The purpose of this section is to collect new coding styles under consideration before they are added to the official [TuLiP Developer's Guide](http://tulip-control.sourceforge.net/doc/dev_guide.html).
 
+### Whitespace, blank-lines
 Whitespace used to preserve indentation on blank lines should be regarded as trailing whitespace, as expounded by Ioannis in [a message](https://sourceforge.net/p/tulip-control/mailman/message/32903471/) on the tulip-control-discuss mailing list.  (N.B., the archives of that mailing list are not available for anonymous reading.)
+
+### Inline imports
+As recommended by @johnyf in [issue 94](https://github.com/tulip-control/tulip-control/issues/94#issuecomment-52112823), imports that are made inline (i.e., within functions that need them) should have a comment placed near the top of the file. E.g., [line 63 of abstract/discretization.py as of 537249](https://github.com/tulip-control/tulip-control/blob/5372498b6dfa5eec912a4e65142d9d44598303b5/tulip/abstract/discretization.py#L63)
